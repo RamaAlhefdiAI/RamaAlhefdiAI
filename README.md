@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Rama Alhefdi 👋
 
-<!--
-**RamaAlhefdiAI/RamaAlhefdiAI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at **King Khalid University** (2023–2027), focused on **Artificial Intelligence** and building practical software solutions.
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🤖 AI Coordinator & Instructor — Google Developer Group on Campus, Abha
+- 🎓 Programming Club member and AI Workshop Lead at King Khalid University
+- 🏆 Finalist at the Asir Hackathon
+- 🛠️ I build practical tools and full-stack applications from scratch, including a **Smart Home Pantry Manager**
+- 🌱 Passionate about knowledge sharing and simplifying complex AI concepts for the tech community
+
+## Tech stack
+
+- **Languages:** Python, SQL, HTML
+- **Interests:** Artificial Intelligence, software development, UI/design
+
+## Connect with me
+
+- 💼 LinkedIn: [Rama Alhefdi](https://www.linkedin.com/in/rama-alhefdi-23bb39220)
