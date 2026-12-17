@@ -42,7 +42,7 @@ medical check in time.
 | 🛡️ [سند Sanad](https://github.com/RamaAlhefdiAI/sanad) | Insurance Innovation Hackathon, stage 2 | Smart event insurance with weather alerts, gate crowd levels, and automatic cover for exhibitors |
 | 🚌 [دربي Darbi](https://github.com/RamaAlhefdiAI/darbi-naqlthon) | Naqlthon 5, Transport General Authority, stage 3 | Shows bus arrival times and crowd levels, then suggests the fastest, most comfortable trip |
 
-| 💡 [مرشد الطاقة Energy Advisor](https://github.com/RamaAlhefdiAI/aramco-consulting-championship) | Aramco Consulting Championship 2026, Top 200 | Helps small businesses cut energy bills with ranked actions, yearly savings, and payback time |
+| 💡 [مرشد الطاقة Energy Advisor](https://github.com/RamaAlhefdiAI/aramco-consulting-championship) | Aramco Consulting Championship 2026 | Helps small businesses cut energy bills with ranked actions, yearly savings, and payback time |
 
 ---
 
