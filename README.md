@@ -20,7 +20,7 @@ Below are my graduation project, competition work, and university projects.
 
 ## 🎓 Graduation Project
 
-### 🧠 NeuroSense
+### NeuroSense
 **AI-Based Early Detection of Alzheimer's Disease Through Cognitive and Behavioral Indicators**
 
 | | |
@@ -38,10 +38,10 @@ Below are my graduation project, competition work, and university projects.
 
 | Project | Event | Repository | Live demo |
 |---|---|---|---|
-| 🌧️ **Majra** | DECIDATA, King Khalid University | [majra](https://github.com/RamaAlhefdiAI/majra) | [Try it](https://ramaalhefdiAI.github.io/majra/) |
-| 🛡️ **Sanad** | Insurance Innovation Hackathon, stage 2 | [sanad](https://github.com/RamaAlhefdiAI/sanad) | [Try it](https://ramaalhefdiAI.github.io/sanad/) |
-| 🚌 **Darbi** | Naqlthon 5, stage 3 | [darbi-naqlthon](https://github.com/RamaAlhefdiAI/darbi-naqlthon) | [Try it](https://ramaalhefdiAI.github.io/darbi-naqlthon/) |
-| 💡 **Energy Guide** | Aramco Consulting Championship 2026 | [aramco-consulting-championship](https://github.com/RamaAlhefdiAI/aramco-consulting-championship) | [Try it](https://ramaalhefdiAI.github.io/aramco-consulting-championship/) |
+| **Majra** | DECIDATA, King Khalid University | [majra](https://github.com/RamaAlhefdiAI/majra) | [Try it](https://ramaalhefdiAI.github.io/majra/) |
+| **Sanad** | Insurance Innovation Hackathon, stage 2 | [sanad](https://github.com/RamaAlhefdiAI/sanad) | [Try it](https://ramaalhefdiAI.github.io/sanad/) |
+| **Darbi** | Naqlthon 5, stage 3 | [darbi-naqlthon](https://github.com/RamaAlhefdiAI/darbi-naqlthon) | [Try it](https://ramaalhefdiAI.github.io/darbi-naqlthon/) |
+| **Energy Guide** | Aramco Consulting Championship 2026 | [aramco-consulting-championship](https://github.com/RamaAlhefdiAI/aramco-consulting-championship) | [Try it](https://ramaalhefdiAI.github.io/aramco-consulting-championship/) |
 
 ---
 
