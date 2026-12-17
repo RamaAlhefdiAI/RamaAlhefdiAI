@@ -15,7 +15,6 @@ Below are my graduation project, competition work, and university projects.
 - 🤖 AI Coordinator & Instructor — Google Developer Group on Campus, Abha
 - 🎓 Programming Club member and AI Workshop Lead at King Khalid University
 - 🏆 Asir Hackathon finalist
-- 💼 LinkedIn: [Rama Alhefdi](https://www.linkedin.com/in/rama-alhefdi-23bb39220)
 
 ---
 
@@ -62,3 +61,15 @@ Repository: [university-projects](https://github.com/RamaAlhefdiAI/university-pr
 ## 🛠️ Focus Areas
 
 Machine Learning · Neural Networks · Data Analysis · Algorithms · SQL · Web Development
+
+---
+
+## 💼 Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rama%20Alhefdi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rama-alhefdi-23bb39220)
+
+<div align="center">
+
+*Thanks for visiting my profile ✨*
+
+</div>
