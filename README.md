@@ -1,68 +1,55 @@
-<div align="center">
-
 # Hi, I'm Rama Alhefdi 👋
 
-### Computer Science student at King Khalid University, building AI that helps people 🇸🇦
+Computer Science student at **King Khalid University (KKU)**, focused on AI and machine learning.
+Below are my graduation project, competition work, and university projects.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![AI](https://img.shields.io/badge/Artificial%20Intelligence-6C3483?style=for-the-badge)
-
-</div>
-
----
-
-## 🌟 About me
-
-- 🤖 **AI Coordinator & Instructor** — Google Developer Group on Campus, Abha
-- 🎓 **Programming Club** member and AI Workshop Lead at King Khalid University
-- 🏆 **Asir Hackathon finalist**
-- 🛠️ I build practical tools from scratch, including a **Smart Home Pantry Manager**
-- 🌱 I love simplifying AI concepts and sharing knowledge with my community
+- 🤖 AI Coordinator & Instructor — Google Developer Group on Campus, Abha
+- 🎓 Programming Club member and AI Workshop Lead at King Khalid University
+- 🏆 Asir Hackathon finalist
+- 💼 LinkedIn: [Rama Alhefdi](https://www.linkedin.com/in/rama-alhefdi-23bb39220)
 
 ---
 
-## 🧠 Graduation project
+## 🎓 Graduation Project
 
-### [NeuroSense](https://github.com/RamaAlhefdiAI/neurosense) · [▶️ جرّبه](https://ramaalhefdiAI.github.io/neurosense/)
+### NeuroSense
 **AI-Based Early Detection of Alzheimer's Disease Through Cognitive and Behavioral Indicators**
 
-A simple screening tool with memory, reaction, and orientation checks that
-helps notice possible early signs sooner, so families can seek a proper
-medical check in time.
+| | |
+|---|---|
+| 💻 Repository | [RamaAlhefdiAI/neurosense](https://github.com/RamaAlhefdiAI/neurosense) |
+| 🌐 Live demo | [Try it](https://ramaalhefdiAI.github.io/neurosense/) |
+| 🎨 Prototype | [View on Canva](https://www.canva.com/design/DAHcxnhb42w/h1e_AlsdhZr042gsl5qIRQ/view?utm_content=DAHcxnhb42w&utm_campaign=designshare&utm_medium=link&utm_source=viewer) |
+
+> The project is currently in the explanation and prototype stage.
+> Implementation and languages come next term.
 
 ---
 
-## 🚀 Hackathons
+## 🏆 Competitions & Hackathons
 
-| Project | Hackathon | What it does |
-|---|---|---|
-| 🌧️ [مجرى Majra](https://github.com/RamaAlhefdiAI/majra) · [▶️ جرّبه](https://ramaalhefdiAI.github.io/majra/) | DECIDATA, King Khalid University | Ranks Asir neighborhoods by flood risk before heavy rain and plans volunteers, pumps, and shelters |
-| 🛡️ [سند Sanad](https://github.com/RamaAlhefdiAI/sanad) · [▶️ جرّبه](https://ramaalhefdiAI.github.io/sanad/) | Insurance Innovation Hackathon, stage 2 | Smart event insurance with weather alerts, gate crowd levels, and automatic cover for exhibitors |
-| 🚌 [دربي Darbi](https://github.com/RamaAlhefdiAI/darbi-naqlthon) · [▶️ جرّبه](https://ramaalhefdiAI.github.io/darbi-naqlthon/) | Naqlthon 5, Transport General Authority, stage 3 | Shows bus arrival times and crowd levels, then suggests the fastest, most comfortable trip |
-
-| 💡 [مرشد الطاقة Energy Advisor](https://github.com/RamaAlhefdiAI/aramco-consulting-championship) · [▶️ جرّبه](https://ramaalhefdiAI.github.io/aramco-consulting-championship/) | Aramco Consulting Championship 2026 | Helps small businesses cut energy bills with ranked actions, yearly savings, and payback time |
-
----
-
-## 🎓 University journey
-
-[University Projects](https://github.com/RamaAlhefdiAI/university-projects) — my Computer Science projects at King Khalid University, organized by year:
-
-- **Year 1** — Programming Fundamentals: grade calculator
-- **Year 2** — OOP, Data Structures, Algorithms: student records, task stack, sorting, expense tracker
-- **Year 3** — Databases, Web, Operating Systems, Networks: library SQL, portfolio page, CPU scheduling, subnet calculator
-- **Year 4** — AI, Data Mining, Security, Software Engineering: study predictor, K-Means, password checker, clinic appointments, Tic Tac Toe with Minimax, and my graduation project NeuroSense
+| Project | Event | Repository | Live demo |
+|---|---|---|---|
+| **Majra** | DECIDATA, King Khalid University | [majra](https://github.com/RamaAlhefdiAI/majra) | [Try it](https://ramaalhefdiAI.github.io/majra/) |
+| **Sanad** | Insurance Innovation Hackathon, stage 2 | [sanad](https://github.com/RamaAlhefdiAI/sanad) | [Try it](https://ramaalhefdiAI.github.io/sanad/) |
+| **Darbi** | Naqlthon 5, stage 3 | [darbi-naqlthon](https://github.com/RamaAlhefdiAI/darbi-naqlthon) | [Try it](https://ramaalhefdiAI.github.io/darbi-naqlthon/) |
+| **Energy Guide** | Aramco Consulting Championship 2026 | [aramco-consulting-championship](https://github.com/RamaAlhefdiAI/aramco-consulting-championship) | [Try it](https://ramaalhefdiAI.github.io/aramco-consulting-championship/) |
 
 ---
 
-## 💼 Connect with me
+## 📚 University Projects
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rama%20Alhefdi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rama-alhefdi-23bb39220)
+Repository: [university-projects](https://github.com/RamaAlhefdiAI/university-projects)
 
-<div align="center">
+| Year | Projects |
+|---|---|
+| **Year 1** | Grade Calculator |
+| **Year 2** | Student Records · Task Stack · Sorting Algorithms · Expense Tracker |
+| **Year 3** | Library Database (SQL) · Personal Web Page · CPU Scheduling · Subnet Calculator |
+| **Year 4** | Grade Prediction · K-Means · Password Strength Checker · Clinic Appointment Booking · Tic Tac Toe with Minimax |
 
-*Thanks for visiting my profile ✨*
+---
 
-</div>
+## 🛠️ Focus Areas
+
+Machine Learning · Neural Networks · Data Analysis · Algorithms · SQL · Web Development
