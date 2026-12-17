@@ -25,7 +25,7 @@
 
 ## 🧠 Graduation project
 
-### [NeuroSense](https://github.com/RamaAlhefdiAI/neurosense)
+### [NeuroSense](https://github.com/RamaAlhefdiAI/neurosense) · [▶️ جرّبه](https://ramaalhefdiAI.github.io/neurosense/)
 **AI-Based Early Detection of Alzheimer's Disease Through Cognitive and Behavioral Indicators**
 
 A simple screening tool with memory, reaction, and orientation checks that
@@ -38,11 +38,11 @@ medical check in time.
 
 | Project | Hackathon | What it does |
 |---|---|---|
-| 🌧️ [مجرى Majra](https://github.com/RamaAlhefdiAI/majra) | DECIDATA, King Khalid University | Ranks Asir neighborhoods by flood risk before heavy rain and plans volunteers, pumps, and shelters |
-| 🛡️ [سند Sanad](https://github.com/RamaAlhefdiAI/sanad) | Insurance Innovation Hackathon, stage 2 | Smart event insurance with weather alerts, gate crowd levels, and automatic cover for exhibitors |
-| 🚌 [دربي Darbi](https://github.com/RamaAlhefdiAI/darbi-naqlthon) | Naqlthon 5, Transport General Authority, stage 3 | Shows bus arrival times and crowd levels, then suggests the fastest, most comfortable trip |
+| 🌧️ [مجرى Majra](https://github.com/RamaAlhefdiAI/majra) · [▶️ جرّبه](https://ramaalhefdiAI.github.io/majra/) | DECIDATA, King Khalid University | Ranks Asir neighborhoods by flood risk before heavy rain and plans volunteers, pumps, and shelters |
+| 🛡️ [سند Sanad](https://github.com/RamaAlhefdiAI/sanad) · [▶️ جرّبه](https://ramaalhefdiAI.github.io/sanad/) | Insurance Innovation Hackathon, stage 2 | Smart event insurance with weather alerts, gate crowd levels, and automatic cover for exhibitors |
+| 🚌 [دربي Darbi](https://github.com/RamaAlhefdiAI/darbi-naqlthon) · [▶️ جرّبه](https://ramaalhefdiAI.github.io/darbi-naqlthon/) | Naqlthon 5, Transport General Authority, stage 3 | Shows bus arrival times and crowd levels, then suggests the fastest, most comfortable trip |
 
-| 💡 [مرشد الطاقة Energy Advisor](https://github.com/RamaAlhefdiAI/aramco-consulting-championship) | Aramco Consulting Championship 2026 | Helps small businesses cut energy bills with ranked actions, yearly savings, and payback time |
+| 💡 [مرشد الطاقة Energy Advisor](https://github.com/RamaAlhefdiAI/aramco-consulting-championship) · [▶️ جرّبه](https://ramaalhefdiAI.github.io/aramco-consulting-championship/) | Aramco Consulting Championship 2026 | Helps small businesses cut energy bills with ranked actions, yearly savings, and payback time |
 
 ---
 
